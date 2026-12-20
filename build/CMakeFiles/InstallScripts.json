@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/alien/rage-ai-cpp/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
